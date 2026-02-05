@@ -1,0 +1,34 @@
+@charset "UTF-8";
+
+section{
+    background: rgb(3, 121, 189);
+    padding: 10px;
+    margin: 3px;
+
+}
+
+body{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-areas: 
+    "annas sixten"
+    "linus ."
+    "liam jacob"
+    ;
+}
+
+#a{
+    grid-area: annas;
+}
+#b{
+    grid-area: jacob;
+}
+#c{
+    grid-area: linus;
+}
+#d{
+    grid-area: liam;
+}
+#e{
+    grid-area: sixten;
+}
