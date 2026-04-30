@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+.filmer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+article img{
+    width: 150px;
+    height: 225px;
+    object-fit: cover;  
+}
+
+body{
+    background-color: rgb(38, 36, 36);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+article {
+    width: 150px;
+    text-align: center;
+    
+}
+
+article a{
+    color: white;
+    text-decoration: none;
+}
+
+
+
+@media screen and (max-width: 700px){
+    body{
+
+        background: red;
+    }
+}
+
+.film-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.film-container img {
+    width: 200px;
+    height: auto;
+
+}
